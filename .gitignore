@@ -1,0 +1,23 @@
+# Angular - התעלמות מהספריות המותקנות ומהתוצרים של הבנייה
+node_modules/
+/dist
+/tmp
+/out-tsc
+.angular/
+
+# Python - התעלמות מקבצים זמניים וסביבות וירטואליות
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# IDE - הגדרות אישיות של עורך הקוד
+.vscode/
+.idea/
+
+# OS - קבצי מערכת של ווינדוס ומק
+Thumbs.db
+.DS_Store
