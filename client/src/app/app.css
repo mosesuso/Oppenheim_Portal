@@ -1,0 +1,33 @@
+/* צבעי דגש לכלי האתרים (ירוק/אמרלד) */
+
+:host {
+  display: block;
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tool-container h2 {
+  color: #047857; /* Emerald 700 */
+}
+
+/* כפתור ירוק מדורג */
+button {
+  background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #059669 0%, #064e3b 100%);
+  box-shadow: 0 6px 15px rgba(16, 185, 129, 0.3);
+}
+
+/* עיצוב שדה ה-URL */
+input[type="text"] {
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #f0fdf4;
+  letter-spacing: 0.5px;
+}
